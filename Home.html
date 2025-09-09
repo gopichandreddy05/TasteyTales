@@ -1,0 +1,387 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Tastey Tales</title>
+  <link rel="icon" href="images/favicon3.png" type="image/x-icon" />
+  <style>
+    /* Base Reset & Typography */
+* {
+  margin: 0;
+  padding: 0;
+  box-sizing: border-box;
+}
+
+body {
+  font-family: 'Segoe UI', sans-serif;
+  background-color: #fdfaf6;
+  color: #333;
+  line-height: 1.6;
+}
+
+
+.header {
+  background-color: #d5bdaf;
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  padding: 1rem 2rem;
+  box-shadow: 0 2px 5px rgba(0,0,0,0.1);
+}
+
+.name {
+  font-size: 1.8rem;
+  font-weight: bold;
+  color: #3c2f2f;
+}
+
+nav ul {
+  list-style: none;
+  display: flex;
+  gap: 1.5rem;
+}
+
+nav ul li a {
+  text-decoration: none;
+  color: #3c2f2f;
+  font-weight: 500;
+}
+
+nav ul li a:hover {
+  color: #a5a58d;
+}
+
+
+main {
+  display: grid;
+  grid-template-columns: 3fr 1fr;
+  gap: 2rem;
+  padding: 2rem;
+}
+
+
+.hero {
+  grid-column: 1 / -1;
+  text-align: center;
+  background-color: #f0efeb;
+  padding: 2rem;
+  border-radius: 8px;
+}
+
+.hero h1 {
+  font-size: 2.5rem;
+  margin-bottom: 0.5rem;
+}
+
+.hero p {
+  font-size: 1.2rem;
+  margin-bottom: 1rem;
+}
+
+.hero a {
+  display: inline-block;
+  padding: 0.6rem 1.2rem;
+  background-color: #a5a58d;
+  color: white;
+  border-radius: 5px;
+  text-decoration: none;
+}
+
+.hero a:hover {
+  background-color: #6b705c;
+}
+.left-column {
+  display: flex;
+  flex-direction: column;
+  gap: 2rem;
+}
+
+.Recipes {
+  background-color: #fff;
+  padding: 1rem;
+  border-radius: 8px;
+}
+
+.Recipes h2 {
+  margin-bottom: 1rem;
+}
+
+.recipe-list {
+  display: flex;
+  flex-direction: column;
+  gap: 2rem;
+}
+
+.recipe-list article {
+  display: flex;
+  gap: 1rem;
+  background-color: #f8f4ec;
+  padding: 1rem;
+  border-radius: 8px;
+  box-shadow: 0 2px 5px rgba(0,0,0,0.05);
+}
+
+.recipe-list img {
+  width: 150px;
+  height: auto;
+  border-radius: 5px;
+  object-fit: cover;
+}
+
+.recipe-list h3 {
+  margin-top: 0;
+}
+
+.recipe-list p {
+  margin: 0.5rem 0;
+}
+
+.recipe-list a {
+  color: #6b705c;
+  font-weight: bold;
+}
+
+.view-all {
+  display: inline-block;
+  margin-top: 1rem;
+  font-weight: bold;
+  color: #6b705c;
+}
+
+.About {
+  background-color: #f0efeb;
+  padding: 1.5rem;
+  border-radius: 8px;
+}
+
+.About h2 {
+  margin-bottom: 1rem;
+}
+
+.About ul {
+  padding-left: 1.5rem;
+}
+
+.About li {
+  margin-bottom: 0.5rem;
+}
+
+.sidebar {
+  background-color: #e9edc9;
+  padding: 1.5rem;
+  border-radius: 8px;
+}
+
+.sidebar h2 {
+  margin-top: 0;
+  margin-bottom: 0.5rem;
+}
+
+.sidebar ul {
+  list-style: none;
+  padding-left: 0;
+}
+
+.sidebar ul li {
+  margin-bottom: 0.5rem;
+}
+
+.sidebar form {
+  margin-top: 1rem;
+}
+
+.sidebar input[type="email"] {
+  padding: 0.5rem;
+  width: 100%;
+  margin-bottom: 0.5rem;
+  border: 1px solid #ccc;
+  border-radius: 4px;
+}
+
+.sidebar button {
+  padding: 0.5rem 1rem;
+  background-color: #6b705c;
+  color: white;
+  border: none;
+  border-radius: 4px;
+}
+.popular-recipes li {
+  margin-bottom: 0.5rem;
+}
+.popular-recipes a {
+  text-decoration: none;
+  color: #3c2f2f;
+}
+.popular-recipes a:hover {
+  color: #a5a58d;
+}
+.popular-recipes {
+  margin-bottom: 1rem;
+}
+.popular-recipes li a:hover {
+  color: #a5a58d;
+}
+
+.Contact {
+  background-color: #fff;
+  padding: 2rem;
+  border-radius: 8px;
+}
+
+.Contact form {
+  max-width: 600px;
+  margin: auto;
+
+}
+
+.Contact input,
+.Contact textarea {
+  width: 50%;
+  padding: 0.5rem;
+  margin-bottom: 1rem;
+  border: 1px solid #ccc;
+  border-radius: 10px;
+}
+
+.Contact input[type="submit"] {
+  background-color: #d4a373;
+  color: white;
+  border: none;
+  cursor: pointer;
+}
+
+
+footer {
+  background-color: #d5bdaf;
+  text-align: center;
+  padding: 1rem;
+  font-size: 0.9rem;
+  color: #3c2f2f;
+}
+
+footer a {
+  margin: 0 0.5rem;
+  color: #3c2f2f;
+}
+  </style>
+
+</head>
+<body>
+  <header class="header">
+    <div class="name">🍴 Tastey Tales</div>
+    <nav>
+      <ul>
+        <li><a href="Home.html">Home</a></li>
+        <li><a href="recipies.html">Recipes</a></li>
+        <li><a href="#Aboutus">About Us</a></li>
+        <li><a href="#Contact">Contact</a></li>
+      </ul>
+    </nav>
+  </header>
+
+  <main>
+
+    <section class="hero">
+      <h1>Welcome to Tastey Tales</h1>
+      <p>Delicious Recipes & Food Stories, Fresh from the Kitchen</p>
+      <a href="recipies.html">Explore Recipes</a>
+    </section>
+
+
+    <div class="left-column">
+      <section class="Recipes">
+        <h2>Latest Recipes</h2>
+        <div class="recipe-list">
+          <article>
+            <img src="images/chacolatelavacake.jpg" alt="Chocolate Lava Cake" width="300" height="200" />
+            <div>
+              <h3>Chocolate Lava Cake</h3>
+              <p>A gooey, rich dessert that melts in your mouth.</p>
+              <a href="recipies.html#chocolate-lava-cake">Read More</a>
+            </div>
+          </article>
+
+          <article>
+            <img src="images/masaladosa.jpg" alt="Spicy Masala Dosa" width="300" height="200" />
+            <div>
+              <h3>Spicy Masala Dosa</h3>
+              <p>South Indian classic with a crispy twist.</p>
+              <a href="recipies.html#spicy-masala-dosa">Read More</a>
+            </div>
+          </article>
+
+          <article>
+            <img src="images/MangoSmoothie.jpg" alt="Mango Smoothie" width="200" height="300" />
+            <div>
+              <h3>Mango Smoothie</h3>
+              <p>Refreshing summer drink with tropical vibes.</p>
+              <a href="recipies.html#mango-smoothie">Read More</a>
+            </div>
+          </article>
+        </div>
+        <a href="recipies.html" class="view-all">View All Recipes</a>
+      </section>
+
+      <section class="About" id="Aboutus">
+        <h2>About Us - Tastey Tales</h2>
+        <p>Welcome to Tasty Tales, a place where food is not just about eating, but about sharing stories, culture, and happiness.</p>
+        <p>We believe every recipe has a story — from the warmth of home-cooked meals to the excitement of discovering street food flavors. Our goal is to bring those stories to life, one delicious bite at a time.</p>
+        <h4>Here at Tasty Tales, you’ll find:</h4>
+        <ul>
+          <li>🥘 Easy recipes for beginners and food lovers.</li>
+          <li>🍰 Desserts and treats to satisfy your sweet cravings.</li>
+          <li>🍲 Traditional dishes that carry the taste of culture.</li>
+          <li>🍔 Honest reviews of restaurants and street food.</li>
+          <li>☕ Tips to make cooking fun and simple.</li>
+        </ul>
+        <p>Whether you’re a seasoned cook or just starting your food journey, we’re here to inspire your kitchen adventures.</p>
+        <p>So, grab your fork and spoon — let’s explore flavors together!</p>
+      </section>
+    </div>
+
+    <aside class="sidebar">
+      <h2>About Me</h2>
+      <p>Hi, I'm Chinta Gopichand! I love cooking and sharing my favorite recipes.</p>
+
+      <h2>Popular Recipes</h2>
+      <ul class="popular-recipes">
+        <li><a href="recipies.html#Paneerbuttermasala">Paneer Butter Masala</a></li>
+        <li><a href="recipies.html#veggie pizza">Veggie Pizza</a></li>
+        <li><a href="recipies.html#Gulab Jamun">Gulab Jamun</a></li>
+      </ul>
+
+      <h2>Subscribe</h2>
+      <form>
+        <input type="email" placeholder="Enter your email" />
+        <button type="submit">Subscribe</button>
+      </form>
+
+      <h2>Tags</h2>
+      <p>#Dessert #Spicy #QuickMeals #Healthy</p>
+    </aside>
+
+
+    <section class="Contact" id="Contact">
+      <h2>Contact Us</h2>
+      <form action="mailto:gopichandreddy630@gmail.com" method="post" enctype="text/plain">
+        <label for="name">Name:</label><br />
+        <input type="text" id="name" name="name" required /><br />
+        <label for="email">Email:</label><br />
+        <input type="email" id="email" name="email" required /><br
+        <label for="message">Message:</label><br />
+        <textarea id="message" name="message" rows="4" required></textarea><br />
+        <input type="submit" value="Send" />
+      </form>
+    </section>
+  </main>
+
+  <footer>
+    <p>© 2025 Tastey Tales. All rights reserved. | Designed with ❤️ by CGR</p>
+    <p>
+      <a href="https://www.instagram.com/gopichand_reddy__/" target="_blank">Instagram</a> |
+      <a href="http://www.youtube.com/@soulfulsouthvlogss" target="_blank">YouTube</a>
+    </p>
+  </footer>
+</body>
+</html>

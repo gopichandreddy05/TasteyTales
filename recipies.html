@@ -1,0 +1,514 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Tasty Tales</title>
+    <link rel="icon" href="images/favicon3.png" type="image/x-icon">
+    <style>
+        body {
+  font-family: 'Segoe UI', sans-serif;
+  background-color: #fdfaf6;
+  color: #333;
+  line-height: 1.6;
+}
+
+
+.header {
+  background-color: #d5bdaf;
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  padding: 1rem 2rem;
+  box-shadow: 0 2px 5px rgba(0,0,0,0.1);
+}
+
+nav ul {
+  list-style: none;
+  display: flex;
+  gap: 1.5rem;
+}
+
+nav ul li a {
+  text-decoration: none;
+  color: #3c2f2f;
+  font-weight: 500;
+}
+
+nav ul li a:hover {
+  color: #a5a58d;
+}
+
+.button-container {
+  text-align: center;
+  margin: 1rem 0;
+}
+.button-container a {
+  text-decoration: none;
+  margin: 0 0.5rem;
+}
+#clc{
+    background-color: chocolate;
+    border: none;
+    color: white;
+    padding: 10px 20px;
+    text-align: center;
+    text-decoration: none;
+    display: inline-block;
+    font-size: 16px;
+    margin: 4px 2px;
+    cursor: pointer;
+    border-radius: 12px;
+}
+#smd{
+    background-color: #fbbf24;
+    border: none;
+    color: white;
+    padding: 10px 20px;
+    text-align: center;
+    text-decoration: none;
+    display: inline-block;
+    font-size: 16px;
+    margin: 4px 2px;
+    cursor: pointer;
+    border-radius: 12px;
+}
+#ms{
+    background-color: yellowgreen;
+    border: none;
+    color: white;
+    padding: 10px 20px;
+    text-align: center;
+    text-decoration: none;
+    display: inline-block;
+    font-size: 16px;
+    margin: 4px 2px;
+    cursor: pointer;
+    border-radius: 12px;
+}
+#pbm{
+    background-color: orange;
+    border: none;
+    color: white;
+    padding: 10px 20px;
+    text-align: center;
+    text-decoration: none;
+    display: inline-block;
+    font-size: 16px;
+    margin: 4px 2px;
+    cursor: pointer;
+    border-radius: 12px;
+}   
+#vp{
+    background-color: lightseagreen;
+    border: none;
+    color: white;
+    padding: 10px 20px;
+    text-align: center;
+    text-decoration: none;
+    display: inline-block;
+    font-size: 16px;
+    margin: 4px 2px;
+    cursor: pointer;
+    border-radius: 12px;
+}
+#gj{
+    background-color: brown;
+    border: none;
+    color: white;
+    padding: 10px 20px;
+    text-align: center;
+    text-decoration: none;
+    display: inline-block;
+    font-size: 16px;
+    margin: 4px 2px;
+    cursor: pointer;
+    border-radius: 12px;
+}
+main {
+  max-width: 900px;
+  margin: 2rem auto;
+  padding: 0 1rem;
+}
+section {
+  margin-bottom: 3rem;
+}
+h1, h2 {
+  color: #6b705c;
+}
+h1 {
+  border-bottom: 2px solid #d5bdaf;
+  padding-bottom: 0.5rem;
+}
+h2 {
+  margin-top: 1.5rem;
+  margin-bottom: 0.5rem;
+}
+ul {
+  list-style: disc inside;
+}
+ol {
+  list-style: decimal inside;
+}
+img {
+  max-width: 100%;
+  height: auto;
+  border-radius: 15px;
+  margin: 1rem 0;
+  
+  
+}
+section {
+  background-color: #f8f4ec;
+}
+section p {
+  margin: 1rem 0;
+}
+
+#arrow {
+  position: fixed;
+  bottom: 20px;
+  left: 20px;
+  z-index: 1000;
+  background-color: black;
+  color: white;
+  padding: 10px 15px;
+  border: none;
+  border-radius: 8px;
+  font-weight: 500;
+  cursor: pointer;
+  box-shadow: 0 2px 6px rgba(0,0,0,0.2);
+  transition: background-color 0.3s;
+}
+#arrow:hover {
+  background-color: whitesmoke;
+  color: #333;
+}
+
+footer {
+  background-color: #d5bdaf;
+  text-align: center;
+  padding: 1rem;
+  color: #3c2f2f;
+  margin-top: 2rem;
+}
+</style>
+</head>
+<body>
+    <header class="header">
+        <div class="name">🍴 Tasty Tales</div>
+        <nav>
+          <ul>
+            <li><a href="Home.html">Home</a></li>
+            <li><a href="recipies.html">Recipes</a></li>
+            <li><a href="Home.html#Aboutus">Aboutus</a></li>
+            <li><a href="Home.html#Contact">Contact</a></li>
+          </ul>
+        </nav> 
+    </header>
+    <br>
+    <div class="button-container" id="button-container">
+    <a href="#chocolate-lava-cake"><button id="clc">Chocolate Lava Cake</button></a>
+    <a href="#spicy-masala-dosa"><button id="smd">Spicy Masala Dosa</button></a>
+    <a href="#mango-smoothie"><button id="ms">Mango Smoothie</button></a>
+    <a href="#Paneerbuttermasala"><button id="pbm">Paneer Butter Masala</button></a>
+    <a href="#veggie pizza"><button id="vp">Veggie Pizza</button></a>
+    <a href="#Gulab Jamun"><button id="gj">Gulab Jamun</button></a>
+</div>
+
+    <main>
+        <section id="chocolate-lava-cake">
+  <h1>🍫 How to Make Chocolate Lava Cake</h1>
+  <img src="images/chacolatelavacake.jpg" alt="Chocolate Lava Cake" width="300" height="200">
+  <br>
+  <p>There’s nothing more tempting than a warm chocolate cake with a gooey molten center. 
+     This <strong>Chocolate Lava Cake</strong> recipe is simple, quick, and guaranteed to impress your taste buds.</p>
+
+  <h2>🛒 Ingredients (Serves 2)</h2>
+  <ul>
+    <li>100g dark chocolate (chopped)</li>
+    <li>50g unsalted butter</li>
+    <li>2 tablespoons all-purpose flour</li>
+    <li>2 tablespoons powdered sugar</li>
+    <li>2 eggs (1 whole egg + 1 yolk)</li>
+    <li>½ teaspoon vanilla extract</li>
+    <li>A pinch of salt</li>
+    <li>Butter & cocoa powder (for greasing molds)</li>
+  </ul>
+
+  <h2>🍳 Step-by-Step Instructions</h2>
+  <ol>
+    <li><strong>Prepare the Molds:</strong> Grease two small ramekins with butter and dust with cocoa powder.</li>
+    <li><strong>Melt the Chocolate:</strong> Melt dark chocolate and butter together in a bowl (microwave or double boiler) and stir until smooth.</li>
+    <li><strong>Make the Batter:</strong> Whisk egg, yolk, sugar, and vanilla until fluffy. Fold in melted chocolate, then sift in flour and salt.</li>
+    <li><strong>Fill the Ramekins:</strong> Pour the batter into ramekins, filling them ¾ full.</li>
+    <li><strong>Bake:</strong> Bake at <strong>200°C (392°F) for 12 minutes</strong>. Edges should be firm, center soft.</li>
+    <li><strong>Serve:</strong> Rest for 1 minute, invert onto a plate, and dust with powdered sugar. Serve with vanilla ice cream 🍨.</li>
+  </ol>
+
+  <h2>⭐ Pro Tips</h2>
+  <ul>
+    <li>Do not overbake, or the center won’t stay gooey.</li>
+    <li>Use high-quality chocolate for rich flavor.</li>
+    <li>You can prepare the batter in advance and refrigerate until baking.</li>
+  </ul>
+
+  <h2>📌 Final Thoughts</h2>
+  <p>This <strong>Chocolate Lava Cake</strong> is the perfect dessert for celebrations, date nights, 
+     or when you just crave something indulgent. With its crisp outer layer and rich molten center, 
+     it’s a treat that melts hearts as quickly as it melts in your mouth.</p>
+</section>
+<br>
+<section id="spicy-masala-dosa">
+  <h1>🌶️ How to Make Spicy Masala Dosa</h>
+    <br>
+    <img src="images/masaladosa.jpg" alt="Spicy Masala Dosa" width="300" height="200">
+    <br>
+    <p>The Spicy Masala Dosa is a beloved South Indian dish known for its crispy texture and flavorful potato filling.Here’s a simple recipe to make this delicious treat at home.</p>
+    <h2>🛒 Ingredients (Serves 4)</h2>
+    <ul>
+      <li>For the Dosa Batter:
+        <ul>
+          <li>1 cup rice</li>
+          <li>½ cup urad dal (split black gram)</li>
+          <li>¼ teaspoon fenugreek seeds</li>
+          <li>Salt to taste</li>
+        </ul>
+      </li>
+      <li>For the Potato Filling:
+        <ul>
+          <li>3 large potatoes (boiled and mashed)</li>
+          <li>1 onion (finely chopped)</li>
+          <li>2 green chilies (finely chopped)</li>
+          <li>1 teaspoon mustard seeds</li>
+          <li>1 teaspoon turmeric powder</li>
+          <li>8-10 curry leaves</li>
+          <li>2 tablespoons oil</li>
+          <li>Salt to taste</li>
+        </ul>
+      </li>
+      <li>Oil or ghee (for cooking dosas)</li>
+    </ul>
+    <h2>🍳 Step-by-Step Instructions</h2>
+    <ol>
+      <li><strong>Prepare the Dosa Batter:</strong> Rinse rice, urad dal, and fenugreek seeds. Soak in water for 4-6 hours. 
+          Grind to a smooth batter, add salt, and ferment overnight.</li>
+      <li><strong>Make the Potato Filling:</strong> Heat oil, add mustard seeds, curry leaves, and chopped onions. 
+          Sauté until golden. Add green chilies, turmeric, and mashed potatoes. Mix well and cook for 5 minutes. 
+          Adjust salt and set aside.</li>
+      <li><strong>Cook the Dosas:</strong> Heat a non-stick pan, pour a ladle of batter, and spread thinly. Drizzle oil/ghee around edges. 
+          Cook until golden and crispy. Flip if needed.</li>
+      <li><strong>Assemble the Dosa:</strong> Place a portion of potato filling on one half of the dosa. Fold over to cover the filling.</li>
+      <li><strong>Serve:</strong> Serve hot with coconut chutney and sambar.</li>
+    </ol>
+    <h2>⭐ Pro Tips</h2>
+    <ul>
+      <li>Ensure the batter is well fermented for crispier dosas.</li>
+      <li>Adjust the spice level in the potato filling to your preference.</li>
+      <li>Use a cast-iron skillet for best results when making dosas.</li>
+    </ul>
+    <h2>📌 Final Thoughts</h2>
+    <p>The <strong>Spicy Masala Dosa</strong> is a delightful dish that combines crispy textures with a burst of flavors. 
+       Perfect for breakfast, lunch, or dinner, it’s a versatile meal that can be enjoyed any time of the day. 
+       So, roll up your sleeves and bring the taste of South India to your kitchen!</p>
+    </section>
+    <br>
+    <section id="mango-smoothie">
+      <h1>🥭 How to Make Mango Smoothie</h1>
+      <img src="images/MangoSmoothie.jpg" alt="Mango Smoothie" width="200" height="300">
+      <br>
+      <p>A refreshing and creamy <strong>Mango Smoothie</strong> is the perfect way to enjoy the tropical sweetness of mangoes. 
+         Here’s a quick and easy recipe to make this delightful drink.</p>
+      <h2>🛒 Ingredients (Serves 2)</h2>
+      <ul>
+        <li>2 ripe mangoes (peeled and chopped)</li>
+        <li>1 cup yogurt (plain or vanilla)</li>
+        <li>½ cup milk (or almond milk)</li>
+        <li>1-2 tablespoons honey or sugar (optional)</li>
+        <li>½ teaspoon cardamom powder (optional)</li>
+        <li>Ice cubes (as needed)</li>
+      </ul>
+      <h2>🍳 Step-by-Step Instructions</h2>
+      <ol>
+        <li><strong>Prepare the Mangoes:</strong> Peel and chop the mangoes into small pieces.</li>
+        <li><strong>Blend the Ingredients:</strong> In a blender, combine chopped mangoes, yogurt, milk, honey/sugar, and cardamom powder. 
+            Blend until smooth.</li>
+        <li><strong>Add Ice:</strong> Add ice cubes to the blender and blend again until frothy and chilled.</li>
+        <li><strong>Serve:</strong> Pour the smoothie into glasses and garnish with a slice of mango or a sprinkle of cardamom powder if desired.</li>
+      </ol>
+      <h2>⭐ Pro Tips</h2>
+      <ul>
+        <li>Use ripe mangoes for the best flavor and sweetness.</li>
+        <li>You can adjust the thickness by adding more or less milk.</li>
+        <li>Add a scoop of vanilla ice cream for an extra indulgent treat.</li>
+      </ul>
+      <h2>📌 Final Thoughts</h2>
+      <p>This <strong>Mango Smoothie</strong> is a delicious and nutritious way to cool down on a hot day. 
+         Packed with vitamins and bursting with tropical flavor, it’s a drink that everyone will love.
+         So, blend up a glass and enjoy the taste of summer!</p>
+    </section>
+    <br>   
+    <section id="Paneerbuttermasala">
+      <h1>🍛 How to Make Paneer Butter Masala</h1>
+      <img src="images/paneerbuttermasala.jpg" alt="Paneer Butter Masala" width="300" height="200">
+      <br>
+      <p><strong>Paneer Butter Masala</strong> is a rich and creamy North Indian dish that features paneer (Indian cottage cheese) in a luscious tomato-based gravy. 
+         Here’s a simple recipe to make this delicious dish at home.</p>
+      <h2>🛒 Ingredients (Serves 4)</h2>
+      <ul>
+        <li>250g paneer (cubed)</li>
+        <li>3 large tomatoes (pureed)</li>
+        <li>1 large onion (finely chopped)</li>
+        <li>2 tablespoons butter</li>
+        <li>1 tablespoon oil</li>
+        <li>1 teaspoon ginger-garlic paste</li>
+        <li>1 teaspoon red chili powder</li>
+        <li>1 teaspoon garam masala</li>
+        <li>½ teaspoon turmeric powder</li>
+        <li>1 teaspoon sugar</li>
+        <li>½ cup fresh cream</li>
+        <li>Salt to taste</li>
+        <li>Fresh coriander leaves (for garnish)</li>
+      </ul>
+      <h2>🍳 Step-by-Step Instructions</h2>
+      <ol>
+        <li><strong>Sauté the Onions:</strong> Heat oil and 1 tablespoon butter in a pan. Add chopped onions and sauté until golden brown.</li>
+        <li><strong>Add Ginger-Garlic Paste:</strong> Add ginger-garlic paste and sauté for another minute until fragrant.</li>
+        <li><strong>Add Tomato Puree:</strong> Pour in the tomato puree and cook until the oil starts to separate from the mixture.</li>
+        <li><strong>Add Spices:</strong> Add red chili powder, turmeric, garam masala, sugar, and salt. Cook for 5-7 minutes on medium heat.</li>
+        <li><strong>Add Paneer:</strong> Gently add the paneer cubes to the gravy and mix well. Cook for another 5 minutes.</li>
+        <li><strong>Add Cream and Butter:</strong> Stir in the fresh cream and remaining butter. Simmer for 2-3 minutes.</li>
+        <li><strong>Garnish and Serve:</strong> Garnish with fresh coriander leaves and serve hot with naan or rice.</li>
+      </ol>
+        <h2>⭐ Pro Tips</h2>
+        <ul>
+          <li>For a richer flavor, you can add cashew paste to the gravy.</li>
+          <li>Adjust the spice level according to your preference.</li>
+          <li>Use fresh paneer for the best texture and taste.</li>
+        </ul>
+        <h2>📌 Final Thoughts</h2>
+        <p><strong>Paneer Butter Masala</strong> is a comforting and indulgent dish that’s perfect for special occasions or a cozy meal at home. 
+           Its creamy texture and flavorful spices make it a favorite among vegetarians and non-vegetarians alike. 
+           So, gather your ingredients and enjoy the process of creating this delightful dish!</p>  
+        </section>
+    <br>
+    <section id="veggie pizza">
+        <h1>🍕 How to Make Veggie Pizza</h1>
+        <img src="images/veggiepizza.jpg" alt="Veggie Pizza" width="300" height="200">
+        <br>
+        <p><strong>Veggie Pizza</strong> is a colorful and delicious dish that’s perfect for vegetarians and pizza lovers alike. 
+             Here’s a simple recipe to make a homemade veggie pizza with a crispy crust and flavorful toppings.</p>
+        <h2>🛒 Ingredients (Serves 4)</h2>
+        <ul>
+            <li>For the Dough:
+            <ul>
+                <li>2 ½ cups all-purpose flour</li>
+                <li>1 teaspoon sugar</li>
+                <li>1 teaspoon salt</li>
+                <li>1 tablespoon olive oil</li>
+                <li>1 cup warm water</li>
+                <li>1 teaspoon active dry yeast</li>
+            </ul>
+            </li>
+            <li>For the Toppings:
+            <ul>
+                <li>½ cup pizza sauce</li>
+                <li>1 ½ cups shredded mozzarella cheese</li>
+                <li>1 bell pepper (sliced)</li>
+                <li>1 small onion (sliced)</li>
+                <li>1 cup mushrooms (sliced)</li>
+                <li>½ cup black olives (sliced)</li>
+                <li>1 tomato (sliced)</li>
+                <li>Fresh basil leaves (for garnish)</li>
+                <li>Oregano and chili flakes (optional)</li>
+            </ul>
+            </li>
+        </ul>
+        <h2>🍳 Step-by-Step Instructions</h2>
+        <ol>
+            <li><strong>Prepare the Dough:</strong> In a bowl, dissolve yeast and sugar in warm water. Let it sit for 5-10 minutes until frothy. 
+                Add flour, salt, and olive oil. Knead into a smooth dough. Cover and let it rise for 1 hour.</li>
+            <li><strong>Preheat the Oven:</strong> Preheat your oven to 220°C (430°F).</li>
+            <li><strong>Roll Out the Dough:</strong> On a floured surface, roll out the dough into a 12-inch circle. Transfer to a pizza stone or baking sheet.</li>
+            <li><strong>Add Sauce and Cheese:</strong> Spread pizza sauce evenly over the dough and sprinkle with shredded mozzarella cheese.</li>
+            <li><strong>Add Toppings:</strong> Arrange bell peppers, onions, mushrooms, olives, and tomato slices on top of the cheese. 
+                Sprinkle with oregano and chili flakes if desired.</li>
+            <li><strong>Bake the Pizza:</strong> Bake in the preheated oven for 12-15 minutes until the crust is golden and the cheese is bubbly.</li>
+            <li><strong>Garnish and Serve:</strong> Garnish with fresh basil leaves, slice, and serve hot.</li>
+        </ol>
+        <h2>⭐ Pro Tips</h2>
+        <ul>
+            <li>For a crispier crust, pre-bake the dough for 5 minutes before adding toppings.</li>
+            <li>Feel free to customize the toppings with your favorite vegetables.</li>
+            <li>Use a pizza stone for even baking and a crispy base.</li>
+        </ul>
+        <h2>📌 Final Thoughts</h2>
+        <p>This <strong>Veggie Pizza</strong> is a delightful and satisfying meal that’s easy to make at home. 
+           With its vibrant toppings and cheesy goodness, it’s sure to be a hit with family and friends. 
+           So, gather your ingredients, get creative with your toppings, and enjoy a slice of homemade pizza heaven!</p>   
+    </section>
+    <br>
+    <section id="Gulab Jamun">
+        <h1>🍮 How to Make Gulab Jamun</h1>
+        <img src="images/Gulabjamun.jpg" alt="Gulab Jamun" width="300" height="200">
+        <br>
+        <p><strong>Gulab Jamun</strong> is a classic Indian dessert made of deep-fried dough balls soaked in a fragrant sugar syrup. 
+             Here’s a simple recipe to make this sweet treat at home.</p>
+        <h2>🛒 Ingredients (Serves 4)</h2>
+        <ul>
+            <li>For the Dough:
+            <ul>
+                <li>1 cup milk powder</li>
+                <li>¼ cup all-purpose flour</li>
+                <li>1 tablespoon ghee (clarified butter)</li>
+                <li>½ teaspoon baking powder</li>
+                <li>¼ cup milk (as needed)</li>
+            </ul>
+            </li>
+            <li>For the Sugar Syrup:
+            <ul>
+                <li>2 cups sugar</li>
+                <li>2 cups water</li>
+                <li>4-5 cardamom pods (crushed)</li>
+                <li>1 teaspoon rose water (optional)</li>
+            </ul>
+            </li>
+            <li>Oil or ghee (for deep frying)</li>
+        </ul>
+        <h2>🍳 Step-by-Step Instructions</h2>
+        <ol>
+            <li><strong>Prepare the Sugar Syrup:</strong> In a saucepan, combine sugar, water, and crushed cardamom pods. 
+                Bring to a boil, then simmer for 5-7 minutes until slightly thickened. Add rose water if using. Keep warm.</li>
+            <li><strong>Make the Dough:</strong> In a bowl, mix milk powder, flour, baking powder, and ghee. 
+                Gradually add milk to form a soft dough. Do not over-knead.</li>
+            <li><strong>Shape the Dough Balls:</strong> Divide the dough into small portions and roll into smooth balls (no cracks).</li>
+            <li><strong>Fry the Dough Balls:</strong> Heat oil/ghee in a deep pan over medium heat. Fry the dough balls in batches until golden brown. 
+                Remove and drain on paper towels.</li>
+            <li><strong>Soak in Syrup:</strong> While still warm, immerse the fried dough balls in the warm sugar syrup. Let them soak for at least 30 minutes.</li>
+            <li><strong>Serve:</strong> Serve gulab jamun warm or at room temperature, garnished with chopped nuts if desired.</li>
+        </ol>
+        <h2>⭐ Pro Tips</h2>
+        <ul>
+            <li>Ensure the oil is at the right temperature (medium heat) to avoid burning or undercooking.</li>
+            <li>Use fresh milk powder for the best texture and flavor.</li>
+            <li>Soak the gulab jamun for a longer time for a more flavorful dessert.</li>
+        </ul>
+        <h2>📌 Final Thoughts</h2>
+        <p><strong>Gulab Jamun</strong> is a beloved dessert that’s perfect for celebrations and special occasions. 
+           Its soft, spongy texture and sweet, aromatic syrup make it a favorite among all age groups. 
+           So, follow this recipe and indulge in the delightful taste of homemade gulab jamun!</p>             
+    </section>   
+    </main>  
+    <br> 
+    <a href="#button-container"><button id="arrow">⬆</button></a>
+   
+    <footer>
+        <p>© 2025 Tastey Tales. All rights reserved.|Designed with ❤️ by CGR</p>
+         <p>
+      <a href="https://www.instagram.com/gopichand_reddy__/?igsh=bjM1bXQ3MGE0bmQ4#" target="blank">Instagram</a> | 
+      <a href="http://www.youtube.com/@soulfulsouthvlogss" target="blank">YouTube</a> | 
+    </footer>    
+    
+    
+</body>
+</html>
